@@ -1,0 +1,6 @@
+com\method_java\servletjdbccrud\resources\JakartaEE11Resource.class
+DaoUser\UserDAO.class
+Model\User.class
+DaoUser\DBServletConnection.class
+com\method_java\servletjdbccrud\JakartaRestConfiguration.class
+Servlet\UserServlet.class
